@@ -1,0 +1,3 @@
+/home/ystal/GraphicsProgramm/build/CMakeFiles/Triangle.dir
+/home/ystal/GraphicsProgramm/build/CMakeFiles/edit_cache.dir
+/home/ystal/GraphicsProgramm/build/CMakeFiles/rebuild_cache.dir
